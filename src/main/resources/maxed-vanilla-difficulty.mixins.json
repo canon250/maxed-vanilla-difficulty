@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "canon250.maxedvanilladifficulty.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"LocalDifficultyMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

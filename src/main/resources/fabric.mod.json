@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "maxed-vanilla-difficulty",
+	"version": "${version}",
+	"name": "Maxed Vanilla Difficulty",
+	"description": "Sets regional and clamped regional difficulty to their max values.",
+	"authors": [
+		"canon250"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/maxed-vanilla-difficulty",
+		"sources": "https://github.com/canon250/maxed-vanilla-difficulty"
+	},
+	"license": "MIT",
+	"icon": "assets/maxed-vanilla-difficulty/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"canon250.maxedvanilladifficulty.MaxedVanillaDifficulty"
+		]
+	},
+	"mixins": [
+		"maxed-vanilla-difficulty.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25"
+	}
+}
