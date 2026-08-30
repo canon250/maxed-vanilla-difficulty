@@ -8,8 +8,6 @@ Both of these values affect the difficulty of gameplay and are core mechanics of
 
 This mod sets them to their respective maximum value.
 
----
-
 ## Expected Changes
 
 * Zombies are more likely to be able to break wooden doors.
